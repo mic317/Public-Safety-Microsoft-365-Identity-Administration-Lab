@@ -240,4 +240,19 @@ Access Management
 Microsoft Intune
 SharePoint Online
 Microsoft Teams
+Microsoft Teams Administration
+Public Safety - Patrol
+Purpose: Patrol operations, shift communications, and operational updates.
+
+Public Safety - Dispatch
+Purpose: Dispatch operations, emergency communications, and coordination activities.
+
+Public Safety - Investigations
+Purpose: Criminal investigations, case coordination, and investigative communications.
+
+Public Safety - Command Staff
+Purpose: Strategic planning, oversight, and administrative communications.
+
+Public Safety - IT
+Purpose: IT administration, technical support, system maintenance, and cybersecurity initiatives.
 Public Safety IT Operations
