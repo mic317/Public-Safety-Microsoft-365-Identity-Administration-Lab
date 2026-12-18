@@ -235,6 +235,28 @@ Access rights are modified to align with supervisory responsibilities while main
 RBAC
 MFA
 Conditional Access
+
+Conditional Access Implementation
+Require MFA for Administrators
+Created a Microsoft Entra ID Conditional Access policy targeting Global Administrators across all cloud applications.
+Policy Configuration:
+
+- Policy: CA - Require MFA for Admins
+- Users: Global Administrators
+- Resources: All cloud applications
+- Grant Control: Require Multi-Factor Authentication
+- Status: Report-only
+The policy was configured to evaluate MFA requirements for privileged administrator accounts before enforcement.
+Security Benefits
+
+- Privileged identity protection
+- Zero Trust security planning
+- Conditional Access administration
+- MFA policy configuration
+- Security policy evaluation
+Evidence
+Configuration screenshots are available in the screenshots/EntraID/ConditionalAccess folder.
+
 User Lifecycle Management
 Access Management
 Microsoft Intune
