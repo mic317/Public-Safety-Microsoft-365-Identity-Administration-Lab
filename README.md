@@ -278,3 +278,46 @@ Purpose: Strategic planning, oversight, and administrative communications.
 Public Safety - IT
 Purpose: IT administration, technical support, system maintenance, and cybersecurity initiatives.
 Public Safety IT Operations
+## Administrative Roles & Role-Based Access Control (RBAC)
+
+### Overview
+Implemented Microsoft Entra ID administrative role assignments within a simulated public safety organization to demonstrate least-privilege access, separation of duties, and delegated administration.
+
+### Administrative Role Assignments
+
+| Account | Assigned Role | Purpose |
+|---|---|---|
+| IT Admin | User Administrator | Manage user accounts and identity lifecycle operations |
+| IT Admin | Groups Administrator | Manage security groups and group memberships |
+| IT Support | Authentication Administrator | Manage authentication methods for supported users |
+| Security Analyst | Security Reader | Review security information without administrative modification permissions |
+
+### Implementation
+- Reviewed built-in Microsoft Entra ID administrative roles.
+- Assigned User Administrator and Groups Administrator to the fictional IT Admin account.
+- Created a dedicated IT Support account and assigned Authentication Administrator.
+- Created a dedicated Security Analyst account and assigned Security Reader.
+- Verified each role assignment in the Microsoft Entra admin center.
+- Captured screenshots documenting the completed configurations.
+
+### Security Principles Demonstrated
+- Role-Based Access Control (RBAC)
+- Principle of Least Privilege
+- Separation of Duties
+- Delegated Administration
+- Read-Only Security Monitoring
+- Identity and Access Governance
+
+### Configuration Evidence
+
+Screenshots of the verified role assignments:
+
+- [User Administrator](screenshots/EntraID/RBAC/RBAC-User-Administrator.png)
+- [Groups Administrator](screenshots/EntraID/RBAC/RBAC-Groups-Administrator.png)
+- [Authentication Administrator](screenshots/EntraID/RBAC/RBAC-Authentication-Administrator.png)
+- [Security Reader](screenshots/EntraID/RBAC/RBAC-Security-Reader.png)
+
+### Outcome
+Successfully configured and verified four administrative role assignments across three fictional IT accounts. This exercise demonstrated how Microsoft Entra ID roles can be used to delegate administrative responsibilities while limiting unnecessary privileged access.
+
+This configuration was completed in a personal lab environment for educational and portfolio purposes.
